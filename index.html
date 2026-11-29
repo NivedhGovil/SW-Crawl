@@ -182,5 +182,41 @@
     </div>
 </div>
 
+<script>
+/* Lets a page that embeds this one pause the crawl.
+
+   The portfolio at nivedhgovil.vercel.app runs this page in a frame and
+   puts a button beside it. Because that page is on another origin it
+   cannot reach in and stop the animation itself, so it asks over
+   postMessage instead, and this answers.
+
+   It replies to "ping" so the button knows a pause is possible: without
+   an answer the button falls back to saying Stop and unloading the
+   frame. It only acts on messages that name this app, only ever starts
+   or stops an animation, and always replies to the origin that asked,
+   so there is nothing here for a stranger to use. */
+addEventListener('message', function (event) {
+    var data = event.data;
+    if (!data || data.app !== 'sw-crawl') return;
+
+    var crawl = document.querySelector('.crawl');
+    if (!crawl) return;
+
+    if (data.action === 'ping') {
+        event.source.postMessage({ app: 'sw-crawl', action: 'pong' }, event.origin);
+        return;
+    }
+
+    if (data.action === 'pause') crawl.style.animationPlayState = 'paused';
+    if (data.action === 'play') crawl.style.animationPlayState = 'running';
+
+    event.source.postMessage({
+        app: 'sw-crawl',
+        action: 'state',
+        paused: crawl.style.animationPlayState === 'paused'
+    }, event.origin);
+});
+</script>
+
 </body>
 </html>
