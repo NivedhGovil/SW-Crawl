@@ -19,6 +19,9 @@ I have learnt:
 among others.
 <br> <br> 
 
+<img width="656" height="177" alt="image" src="https://github.com/user-attachments/assets/19410775-f24a-4e59-a4e1-805d985d7a6e" />
+
+
 ## November 6, 2026
 Onto making my website! Created the basic HTML page.<br> <br> 
 
@@ -27,6 +30,9 @@ Onto making my website! Created the basic HTML page.<br> <br>
 
 ## November 7, 2026
 Coding the main architecture of the CSS that controls the crawl movement.<br> <br>  
+
+<img width="867" height="310" alt="image" src="https://github.com/user-attachments/assets/868d4965-2d66-4c6d-b87d-1d016f6fde50" />
+
 
 ## November 8, 2026
 Further updating the HTML and CSS, to make the crawl work. However, it is not as per what I wanted. I think that I need to learn a few more declarations and reattempt it. <br> <br> 
