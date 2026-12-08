@@ -23,3 +23,4 @@ You can clone this repository to your local machine to view it: <br>
 AI was only used to help me debug the bugs and help me further refine the code.
 
 
+<img width="1297" height="700" alt="image" src="https://github.com/user-attachments/assets/3d2157d8-d0a8-43f9-b197-4f86be8f3550" />
