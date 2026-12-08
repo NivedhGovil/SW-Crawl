@@ -34,3 +34,10 @@ Last stage of building the website! I add a calc feature for the translateY move
 
 # November 10, 2026
 The website is ready! Now I am going to deploy it, using Vercel. <br> <br> 
+
+
+<img width="1297" height="700" alt="image" src="https://github.com/user-attachments/assets/79d89896-11b4-4e29-92b1-cf25ac6150be" />
+
+<img width="1279" height="681" alt="image" src="https://github.com/user-attachments/assets/30a80be8-bdd4-47b1-a135-8211f578c60e" />
+
+
