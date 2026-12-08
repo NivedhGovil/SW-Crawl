@@ -22,6 +22,9 @@ among others.
 ## November 6, 2026
 Onto making my website! Created the basic HTML page.<br> <br> 
 
+<img width="703" height="565" alt="image" src="https://github.com/user-attachments/assets/27694e2e-e912-4de9-a3fc-62da1cb50350" />
+
+
 ## November 7, 2026
 Coding the main architecture of the CSS that controls the crawl movement.<br> <br>  
 
