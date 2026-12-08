@@ -1,4 +1,4 @@
-.crawl {
+/* .crawl {
     position: absolute;
     top: 100%; /* Starts the text just below the bottom of the screen */
     animation: crawl 220s infinite linear ; /*  Infinite constant speed 'crawl' animation for 150s */
@@ -10,7 +10,7 @@
     font-size: 48px;
     line-height: 1.5; /* Adds spacing between lines for readability */
 
-}
+} */
 
 .star-wars {
     perspective: 45vh; /* How strongly the text shrinks into the distance (about 400px on a laptop screen) */
